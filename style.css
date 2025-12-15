@@ -1,0 +1,18 @@
+.conteiner{
+    display: flex;
+    flex-direction: row;
+    border: 1px dashed white;
+    background-color: #fff559;
+    justify-content: space-around;
+    height: 200px;
+    align-items: center;
+}
+.conteiner li{
+    flex-grow: 1;
+    margin-top: 5px;
+    margin-bottom: 2px;
+    margin-right: 8px;
+    background-color: #ffad55;
+    list-style-type: none;
+    font-size: 50px;
+}
